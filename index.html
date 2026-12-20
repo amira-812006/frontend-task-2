@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- Tailwind css -->
+    <script src="js/browser@4.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="w-[90%] m-auto">
+
+        <div class="grid  sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6">
+    
+    
+            <h2>Lorem, ipsum.</h2>
+            <h2>Lorem, ipsum.2</h2>
+            <h2>Lorem, ipsum.3</h2>
+            <h2>Lorem, ipsum.4</h2>
+            <div class="lg:col-span-2 xl:col-span-1">
+                <h2>Lorem, ipsum.5</h2>
+            </div>
+            <div class="lg:col-span-2 xl:col-span-1">
+                <h2>Lorem, ipsum.6</h2>
+            </div>
+    
+    
+    
+        </div>
+
+    </div>    
+
+
+
+</body>
+</html>
+
+
+
+<!-- 
+
+1-Grid ===>   Grid css  ===>Responsive
+2- Template
+3- Classes Name
+
+=============================
+Bootstrap Vs Tailwind
+
+Tailwind  =====>Classes Name   ==> ex: m-12.5 ==>*4= 50px   lg:m-[18px] ==>customise  xl:m-10 ====>better for tailwind
+        ======>Template 0
+        ======>Grid .5
+
+
+Bootstrap =====>Classes Name   0
+        ======>Template 1
+        ======>Grid .5
+
+========================================
+
+
+Files:
+ browser@4.js
+
+
+ xs  ===>  1px     : 640px   ====>   1  1  1  1  1  1
+ sm  ===>  640px   : 768px   ====>   2  2  2
+ md  ===>  768px   : 1024px  ====>   3  3
+ lg  ===>  1024px  : 1280px  ====>   4  2
+ xl  ===>  1280px  : 1536px  ====>   6
+ 2xl ===>  1526px  : infinite ====>
+
+-->
